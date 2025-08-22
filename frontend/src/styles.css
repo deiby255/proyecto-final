@@ -1,0 +1,131 @@
+:root{
+  --bg:#0f1115;         
+  --text:#eaeaea;        
+  --muted:#9aa0a6;
+  --header-bg:#0ea5e9;   
+  --link:#60a5fa;
+  --card:#161a22;
+  --border:#2a2f3a;
+}
+
+*{ box-sizing: border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+}
+
+
+a{ color:var(--link); text-decoration:none; }
+a:hover{ text-decoration:underline; }
+
+
+.topbar{
+  background:var(--header-bg);
+  color:#fff;
+  padding:10px 16px;
+  font-weight:600;
+  position: sticky;
+  top: 0;
+}
+.topbar a{ color:#fff; margin-right:12px; }
+
+
+.container{ max-width:1100px; margin:16px auto; padding:0 16px; }
+
+
+input,select,textarea{
+  background:var(--card);
+  color:var(--text);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:8px 10px;
+  outline:none;
+}
+button{
+  background:var(--link);
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  padding:8px 12px;
+  cursor:pointer;
+}
+button:hover{ filter:brightness(1.1); }
+
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:var(--card);
+  border:1px solid var(--border);
+  overflow:hidden;
+}
+th,td{ padding:10px 12px; border-bottom:1px solid var(--border); }
+th{ color:var(--muted); text-transform:uppercase; font-size:12px; letter-spacing:.04em; }
+
+
+app-login,
+app-registro,
+app-dashboard{
+  display:block;
+  max-width: 760px;         
+  margin: 48px auto;        
+  padding: 24px;
+  background: var(--card);  
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+
+app-login h2,
+app-registro h2,
+app-dashboard h2{
+  font-size: 28px;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+
+app-login form,
+app-registro form,
+app-dashboard form{
+  display: grid;
+  gap: 12px;
+}
+
+app-login input,
+app-registro input,
+app-dashboard input,
+app-login select,
+app-registro select,
+app-dashboard select,
+app-login textarea,
+app-registro textarea,
+app-dashboard textarea{
+  width: 100%;
+  font-size: 16px;
+  padding: 12px 14px;
+}
+
+
+app-login button,
+app-registro button,
+app-dashboard button{
+  font-size: 16px;
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+
+app-dashboard table{
+  margin-top: 16px;
+  font-size: 16px;
+}
+
+app-dashboard th, app-dashboard td{
+  padding: 12px 14px;
+}
+
